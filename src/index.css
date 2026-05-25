@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Andino Design System Colors */
+  --color-entel-blue-50: #E6EEFF;
+  --color-entel-blue-100: #CCE0FF;
+  --color-entel-blue-200: #99C2FF;
+  --color-entel-blue-300: #66A3FF;
+  --color-entel-blue-400: #3385FF;
+  --color-entel-blue-500: #0050FF;
+  --color-entel-blue-600: #0046E2;
+  --color-entel-blue-800: #002D9C;
+  --color-entel-blue-900: #001B5E;
+
+  --color-entel-orange-100: #FFEFE6;
+  --color-entel-orange-200: #FFD2B3;
+  --color-entel-orange-300: #FFA880;
+  --color-entel-orange-400: #FF7D4D;
+  --color-entel-orange-500: #FF5A00;
+  --color-entel-orange-600: #E64F00;
+  --color-entel-orange-800: #B33D00;
+
+  --color-eco-green-100: #E6FAF3;
+  --color-eco-green-200: #B3F5DC;
+  --color-eco-green-500: #00D285;
+  --color-eco-green-600: #00BD78;
+  --color-eco-green-800: #00935D;
+
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-1: #F5F6F9;
+  --color-neutral-2: #EAECEF;
+  --color-neutral-3: #DCE0E5;
+  --color-neutral-4: #C9D0DA;
+  --color-neutral-5: #9EA8B6;
+  --color-neutral-6: #788596;
+  --color-neutral-7: #5A677B;
+  --color-neutral-8: #323D4E;
+  --color-neutral-9: #1E2530;
+  --color-neutral-10: #000000;
+
+  --color-error-light: #FFECEB;
+  --color-error-base: #E1251B;
+  --color-success-base: #00B369;
+  --color-warning-base: #FF9900;
+
+  /* Border Radii matching Andino */
+  --radius-andino-none: 0px;
+  --radius-andino-tiny: 4px;
+  --radius-andino-small: 8px;
+  --radius-andino-medium: 12px;
+  --radius-andino-large: 16px;
+  --radius-andino-soft: 24px;
+  --radius-andino-rounded: 9999px;
+  --radius-andino-circle: 50%;
+
+  /* Spacing matching Andino Space Scale */
+  --spacing-andino-none: 0px;
+  --spacing-andino-xxs: 2px;
+  --spacing-andino-xs: 4px;
+  --spacing-andino-s: 8px;
+  --spacing-andino-sm: 12px;
+  --spacing-andino-base: 16px;
+  --spacing-andino-m: 24px;
+  --spacing-andino-l: 32px;
+  --spacing-andino-xl: 48px;
+  --spacing-andino-xxl: 64px;
+  --spacing-andino-3xl: 80px;
+  --spacing-andino-4xl: 96px;
+  --spacing-andino-5xl: 112px;
+  --spacing-andino-6xl: 128px;
+}
+
